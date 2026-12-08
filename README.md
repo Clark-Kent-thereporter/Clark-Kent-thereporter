@@ -1,4 +1,5 @@
 ## 𝓗𝓮𝓵𝓵𝓸! (bark)
+![demo.gif](https://i.pinimg.com/originals/e5/69/0b/e5690bcfc9237a95809211f94ae1bae2.gif)
 ⚬
 ### Reporting from the Daily Planet ⊹ ࣪ ˖
 
