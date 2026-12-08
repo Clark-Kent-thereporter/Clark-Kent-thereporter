@@ -1,7 +1,6 @@
 ## Hi there 👋
 
-<!--
-**Clark-Kent-thereporter/Clark-Kent-thereporter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![demo.gif](https://64.media.tumblr.com/d15241a6e0dce5cbe640c0f41aa6b8e2/tumblr_mvjj7buDEF1rcip06o1_400.gif)
 
 Here are some ideas to get you started:
 
