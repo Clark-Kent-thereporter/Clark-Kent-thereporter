@@ -1,4 +1,4 @@
-## 𝓗𝓮𝓵𝓵𝓸!
+## 𝓗𝓮𝓵𝓵𝓸! (bark)
 ⚬
 ### Reporting from the Daily Planet ⊹ ࣪ ˖
 
