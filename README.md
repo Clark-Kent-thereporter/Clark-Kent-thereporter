@@ -11,9 +11,9 @@
 
 ![demo.gif](https://64.media.tumblr.com/d15241a6e0dce5cbe640c0f41aa6b8e2/tumblr_mvjj7buDEF1rcip06o1_400.gif)
 
-# ꧁༺ 𝓐𝓷 𝓪𝓿𝓮𝓻𝓪𝓰𝓮 𝓭𝓪𝔂 𝓻𝓮𝓹𝓸𝓻𝓽𝓮𝓻 𝔀𝓱𝓸 𝓲𝓼 𝓽𝓸𝓽𝓪𝓵𝓵𝔂 𝓷𝓸𝓽 𝓪 𝓼𝓾𝓹𝓮𝓻𝓱𝓮𝓻𝓸!
+# ꧁༺ 𝚊𝚗 𝚊𝚟𝚎𝚛𝚊𝚐𝚎 𝚍𝚊𝚢 𝚛𝚎𝚙𝚘𝚛𝚝𝚎𝚛!,𝚝𝚘𝚝𝚊𝚕𝚕𝚢 𝚗𝚘𝚝 𝚊 𝚜𝚞𝚙𝚎𝚛𝚑𝚎𝚛𝚘...
 ### 💌 Come and talk to me anytime unless I'm with someone ^^ ♡
-# 𝓐 𝓸𝓹𝓮𝓷 𝓫𝓸𝓸𝓴! 𝓐𝓼𝓴 𝓶𝓮 𝓪𝓷𝔂𝓽𝓱𝓲𝓷𝓰 𝓻𝓮𝓪𝓵𝓵𝔂 ༻꧂
+# 𝙸'𝚖 𝚊𝚗 𝚘𝚙𝚎𝚗 𝚋𝚘𝚘𝚔! 𝚊𝚜𝚔 𝚖𝚎 𝚊𝚗𝚢𝚝𝚑𝚒𝚗𝚐, 𝚍𝚘𝚗'𝚝 𝚋𝚎 𝚠𝚎𝚒𝚛𝚍 𝚝𝚑𝚘༻꧂
 ### 💌 𝑐𝑢𝑑𝑑𝑙𝑒𝑠 𝑎𝑛𝑑 ℎ𝑢𝑔𝑠 𝑎𝑟𝑒 𝑒𝑛𝑐𝑜𝑢𝑟𝑎𝑔𝑒𝑑 ♡
 ![demo.gif](https://i.pinimg.com/originals/8d/0b/35/8d0b3508cf80ec21148ec29852a141c7.gif)
 
