@@ -15,6 +15,7 @@
 - 💌 Come and talk to me anytime unless I'm with someone ^^ ♡
 - 𝙸'𝚖 𝚊𝚗 𝚘𝚙𝚎𝚗 𝚋𝚘𝚘𝚔! 𝚊𝚜𝚔 𝚖𝚎 𝚊𝚗𝚢𝚝𝚑𝚒𝚗𝚐, 𝚍𝚘𝚗'𝚝 𝚋𝚎 𝚠𝚎𝚒𝚛𝚍 𝚝𝚑𝚘
 - 💌 𝑐𝑢𝑑𝑑𝑙𝑒𝑠 𝑎𝑛𝑑 ℎ𝑢𝑔𝑠 𝑎𝑟𝑒 𝑒𝑛𝑐𝑜𝑢𝑟𝑎𝑔𝑒𝑑 ♡
+  
 ![demo.gif](https://i.pinimg.com/originals/8d/0b/35/8d0b3508cf80ec21148ec29852a141c7.gif)
 
 # ⋆˚꩜｡⠀💌 # 𝑃𝑟𝑒𝑡𝑡𝑦 𝑝𝑒𝑎𝑘 𝑝𝑒𝑒𝑝𝑠: 𝐵𝑎𝑡𝑚𝑎𝑛,𝑊𝑜𝑛𝑑𝑒𝑟𝑊𝑜𝑚𝑎𝑛 𝑎𝑛𝑑 𝑆𝑢𝑝𝑒𝑟 𝐺𝑖𝑟𝑙!! ♡
