@@ -1,4 +1,4 @@
-## 𝓗𝓮𝓵𝓵𝓸! 
+## 𝓗𝓮𝓵𝓵𝓸! (bark)
 ∴.·:¨⋆¨:·. ⚘ "𝙸 𝚕𝚘𝚟𝚎 𝚊𝚕𝚕 𝚘𝚏 𝚢𝚘𝚞" ⚘ .·:¨⋆¨:·.∴
 
 ![demo.gif](https://i.pinimg.com/originals/e5/69/0b/e5690bcfc9237a95809211f94ae1bae2.gif)
@@ -23,4 +23,4 @@
 
 ![demo.gif](https://i.pinimg.com/originals/69/f8/01/69f80127ea22e89381748547a0461c2b.gif)
  ˚꩜｡ ![demo.gif](https://i.pinimg.com/originals/0c/7c/32/0c7c3201f109a43cc80a236c9edbd932.gif)
-(bark)
+
